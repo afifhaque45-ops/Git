@@ -12,3 +12,4 @@ name = input("Enter your name: ")
 print(greet(name))
 print(f"The length of your name is: {length_of_string(name)}")
 
+#added a comment
